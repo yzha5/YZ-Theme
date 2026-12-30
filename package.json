@@ -1,0 +1,21 @@
+{
+  "name": "yz-theme",
+  "displayName": "yz-theme",
+  "description": "",
+  "version": "0.0.1",
+  "engines": {
+    "vscode": "^1.150.0"
+  },
+  "categories": [
+    "Themes"
+  ],
+  "contributes": {
+    "themes": [
+      {
+        "label": "YZ Theme Dark",
+        "uiTheme": "vs-dark",
+        "path": "./themes/YZ-Theme-Dark-color-theme.json"
+      }
+    ]
+  }
+}
