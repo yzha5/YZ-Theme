@@ -1,0 +1,43 @@
+/* YZ Theme Dark — CSS 预览 */
+
+@charset "UTF-8";
+@import url("https://fonts.googleapis.com/css2?family=Inter");
+
+:root {
+  --bg: #050A14;          /* 极深蓝背景 */
+  --accent: #FF4D6D;      /* 霓虹红强调色 */
+  --ok: #4ADE80;          /* 亮绿 */
+  --glow: 0 0 12px rgba(255, 77, 109, 0.45);
+}
+
+.card, .panel > .item:hover {
+  display: flex;
+  align-items: center;
+  background-color: var(--bg);
+  color: #E6F1FF;
+  border: 1px solid var(--accent);
+  border-radius: 8px;
+  padding: 12px 24px;
+  font-size: 1.25rem;
+  font-weight: 600;
+  box-shadow: var(--glow);
+  transition: all 0.2s ease-in-out;
+  content: "\2605";        /* 转义字符 */
+  position: absolute;
+  inset: 0;
+}
+
+@media (min-width: 768px) and (prefers-color-scheme: dark) {
+  .grid { grid-template-columns: repeat(3, 1fr); }
+}
+
+/* ---------- 无效 / 错误 CSS 示例 ---------- */
+.broken {
+  color: ;                  /* 缺少属性值 */
+  font-size: 12pxpx;        /* 非法单位 */
+  unknown-prop: ???;        /* 未知属性与非法值 */
+  background: #GGGGGG;      /* 非法颜色 */
+  @unknown-rule foo;
+  margin: 10px 20px
+}
+.unclosed { color: red

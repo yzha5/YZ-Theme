@@ -203,3 +203,12 @@ const nullish: number = (maybe?.id ?? 0) + 1;
 // ---------- 导入导出（用于观察 import/export 着色）----------
 export { greet, controlFlow, loopDemo, identity, UserService, Color, Direction };
 export default BaseService;
+
+// ---------- 纯无效 token / 语法错误（观察 invalid 与 error 着色） ----------
+// @ts-nocheck
+const broken = ;                       // 缺少表达式：语法错误
+const unterminated = "未闭合的字符串    // 字符串未闭合：后续全部被吞入
+const badTokens = @#$%^&* ???;         // 非法字符：invalid / invalid.illegal
+function ( { : }                       // 残缺的函数与括号
+const colorLiteral: string = "#FF4D6D"; // 颜色常量：constant.other.color
+const templateMix = `值: ${broken} \t 结束`; // 模板插值 + 转义字符

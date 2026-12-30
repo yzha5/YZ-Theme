@@ -1,20 +1,55 @@
 {
   "name": "yz-theme",
-  "displayName": "yz-theme",
-  "description": "",
-  "version": "0.0.1",
+  "displayName": "YZ Theme",
+  "description": "Four coordinated VS Code color themes: deep-blue neon dark, eye-friendly dark, cool light and warm paper, with vivid syntax highlighting and WCAG-checked contrast.",
+  "version": "1.0.0",
+  "publisher": "yzha5",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/yzha5/YZ-Theme.git"
+  },
   "engines": {
-    "vscode": "^1.150.0"
+    "vscode": "^1.85.0"
   },
   "categories": [
     "Themes"
   ],
+  "keywords": [
+    "theme",
+    "dark",
+    "light",
+    "eye-friendly",
+    "neon",
+    "color theme",
+    "护眼"
+  ],
+  "icon": "images/yz-theme-icon.png",
+  "galleryBanner": {
+    "color": "#050A14",
+    "theme": "dark"
+  },
   "contributes": {
     "themes": [
       {
         "label": "YZ Theme Dark",
         "uiTheme": "vs-dark",
         "path": "./themes/YZ-Theme-Dark-color-theme.json"
+      },
+      {
+        "label": "YZ Theme Dark Comfort",
+        "uiTheme": "vs-dark",
+        "path": "./themes/YZ-Theme-Dark-Comfort-color-theme.json"
+      },
+      {
+        "label": "YZ Theme Light",
+        "uiTheme": "vs",
+        "path": "./themes/YZ-Theme-Light-color-theme.json"
+      },
+      {
+        "label": "YZ Theme Light Paper",
+        "uiTheme": "vs",
+        "path": "./themes/YZ-Theme-Light-Paper-color-theme.json"
       }
     ]
   }

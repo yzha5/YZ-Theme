@@ -1,4 +1,7 @@
 .vscode/**
 .vscode-test/**
 .gitignore
+.vscodeignore
+.workbuddy/**
 vsc-extension-quickstart.md
+THEME-COLOR-REFERENCE.md

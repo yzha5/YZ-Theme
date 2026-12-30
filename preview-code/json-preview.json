@@ -1,0 +1,35 @@
+{
+  "level0": {
+    "level1": {
+      "level2": {
+        "level3": {
+          "level4": {
+            "level5": {
+              "level6": {
+                "level7": {
+                  "level8": "九层嵌套键：依次展示 JSON Key - Level 0 ~ 8 的彩虹配色"
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "numbers": [0, 42, 3.14159, 1e10, -273.15, 0xff, 0b1010, 1_000_000],
+  "booleans": [true, false],
+  "nullValue": null,
+  "escapes": "换行\n制表\t引号\"反斜杠\\ unicode\u00A9",
+  "colors": ["#FF4D6D", "#4ADE80", "#38BDF8", "#FDE047"],
+  "url": "https://code.visualstudio.com/api/references/theme-color",
+  "emptyObject": {},
+  "emptyArray": [],
+
+  // 以下为故意写入的无效 JSON 片段，用于观察 invalid / 错误波浪线着色
+  unquotedKey: '单引号字符串',
+  trailingComma: [1, 2, 3,],
+  undefinedValue: undefined,
+  missingColon "键与值之间缺少冒号",
+  NaN: NaN,
+  broken: @@@ ###
+}

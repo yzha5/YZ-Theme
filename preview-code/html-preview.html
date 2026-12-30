@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <title>YZ Theme Dark — HTML 预览</title>
+  <style>
+    /* 内联 CSS：观察嵌入样式着色 */
+    .card { color: #E6F1FF; background: #050A14; border: 1px solid #FF4D6D; }
+    #hero { font-size: 24px; }
+  </style>
+</head>
+<body>
+  <!-- 注释：斜体灰蓝色 -->
+  <header id="hero" class="container main-card" data-role="banner">
+    <h1>霓虹深蓝主题预览</h1>
+    <p>标签名红色，属性名琥珀斜体，属性字符串绿色。</p>
+    <a href="https://code.visualstudio.com" title="VS Code 官网">链接与 URL</a>
+  </header>
+
+  <section class="grid" hidden>
+    <img src="./logo.png" alt="logo" />
+    <input type="text" value="hello &amp; world" disabled>
+    <br>
+  </section>
+
+  <script>
+    // 内联 JS：语法高亮与错误示例
+    const msg = "hello";
+    const bad = ;
+    console.log(msg, @);
+  </script>
+
+  <!-- 以下为故意写出的无效 HTML，用于观察 invalid / 错误着色 -->
+  <spna class="broken" title=未加引号的属性值>
+    <div @@invalid-attribute @#$%^&*>
+      未闭合实体 &notanentity; 与残缺标签 <p
+  </spna>
+</body>
+</html>
