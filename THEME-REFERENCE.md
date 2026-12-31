@@ -40,7 +40,7 @@
 | `editorCursor.foreground` | `#FF4D6D` | 光标颜色，霓虹红。 |
 | `editor.lineHighlightBackground` | `#0B1526` | 当前活动行的背景高亮色。 |
 | `editor.selectionBackground` | `#1E3A5F` | 选中文本的背景色。 |
-| `editor.inactiveSelectionBackground` | `#142844` | 非活动编辑器中选中文本的背景色。 |
+| `editor.inactiveSelectionBackground` | `#14284480` | 非活动编辑器中选中文本的背景色；官方要求必须非不透明，以免遮盖错误波浪线等下层装饰，故使用 8 位 RGBA（约 50% 不透明度）。 |
 | `editor.selectionHighlightBackground` | `#1E3A5F80` | 与选中内容相同单词的浅色高亮背景。 |
 | `editor.wordHighlightBackground` | `#38BDF828` | 光标所在单词的引用高亮背景。 |
 | `editor.wordHighlightStrongBackground` | `#38BDF840` | 光标所在单词的定义处高亮背景。 |

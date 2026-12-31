@@ -6,7 +6,7 @@
 		"editorCursor.foreground": "#FF6B81",
 		"editor.lineHighlightBackground": "#13223A",
 		"editor.selectionBackground": "#243E60",
-		"editor.inactiveSelectionBackground": "#1B304D",
+		"editor.inactiveSelectionBackground": "#1B304D80",
 		"editor.selectionHighlightBackground": "#243E6090",
 		"editor.wordHighlightBackground": "#6BC8F028",
 		"editor.wordHighlightStrongBackground": "#6BC8F040",

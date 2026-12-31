@@ -8,6 +8,7 @@
 
 - 优化 VSIX 打包体积：预览截图改为从 GitHub 仓库外链加载，不再打入扩展包（扩展图标仍保留在包内），下载包由 2.58 MB 降至约 59 KB。
 - 将 5 张预览截图等比缩至 1600×900，减小仓库体积与市场页加载耗时。
+- 修正 `editor.inactiveSelectionBackground`（四版）与亮色版 `editor.selectionHighlightBackground` 为半透明 8 位色值，符合官方「不得遮盖下层装饰」的要求。
 
 ## [1.0.0] - 2026-12-31
 
