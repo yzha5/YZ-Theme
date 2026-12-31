@@ -544,7 +544,8 @@
 		{
 			"name": "Markdown - Markup Raw Inline",
 			"scope": [
-				"text.html.markdown markup.inline.raw.markdown"
+				"markup.inline.raw.string.markdown",
+				"markup.inline.raw.markdown"
 			],
 			"settings": {
 				"foreground": "#C4A4EC"
@@ -553,7 +554,8 @@
 		{
 			"name": "Markdown - Markup Raw Inline Punctuation",
 			"scope": [
-				"text.html.markdown markup.inline.raw.markdown punctuation.definition.raw.markdown"
+				"markup.inline.raw.string.markdown punctuation.definition.raw.markdown",
+				"markup.inline.raw.markdown punctuation.definition.raw.markdown"
 			],
 			"settings": {
 				"foreground": "#7B93B5"

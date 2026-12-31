@@ -251,8 +251,8 @@
 | `name` | `scope` | `settings` | 作用说明 |
 | --- | --- | --- | --- |
 | `Markdown - Plain` | `text.html.markdown`、`punctuation.definition.list_item.markdown` | `#E6F1FF` | Markdown 普通正文及列表项标记（`-`、`*`、数字序号）。 |
-| `Markdown - Markup Raw Inline` | `text.html.markdown markup.inline.raw.markdown` | `#C084FC` | 行内代码（反引号包裹的内容）。 |
-| `Markdown - Markup Raw Inline Punctuation` | `text.html.markdown markup.inline.raw.markdown punctuation.definition.raw.markdown` | `#5A7396` | 行内代码两侧的反引号本身。 |
+| `Markdown - Markup Raw Inline` | `markup.inline.raw.string.markdown`、`markup.inline.raw.markdown` | `#C084FC` | 行内代码（反引号包裹的内容）。VS Code 内置 Markdown 语法实际发出 `markup.inline.raw.string.markdown`，故以此为准并保留通用写法兼容第三方语法。 |
+| `Markdown - Markup Raw Inline Punctuation` | `markup.inline.raw.string.markdown punctuation.definition.raw.markdown`、`markup.inline.raw.markdown punctuation.definition.raw.markdown` | `#5A7396` | 行内代码两侧的反引号本身。 |
 | `Markdown - Heading` | `markdown.heading`、`markup.heading \| markup.heading entity.name`、`markup.heading.markdown punctuation.definition.heading.markdown` | `#4ADE80` | Markdown 标题（`#` ~ `######`）及标题标记、标题文字。 |
 | `Markup - Italic` | `markup.italic` | `#FF7AC6`、`italic` | 斜体标记文本（`*text*`）。 |
 | `Markup - Bold` | `markup.bold`、`markup.bold string` | `#FF7AC6`、`bold` | 粗体标记文本（`**text**`）。 |
