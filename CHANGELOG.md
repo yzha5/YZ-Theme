@@ -2,6 +2,13 @@
 
 本扩展的所有重要变更均记录在此，格式参考 [Keep a Changelog](https://keepachangelog.com/zh-CN/)，版本号遵循 [Semantic Versioning](https://semver.org/lang/zh-CN/)。
 
+## [1.0.1] - 2026-12-31
+
+### 变更
+
+- 优化 VSIX 打包体积：预览截图改为从 GitHub 仓库外链加载，不再打入扩展包（扩展图标仍保留在包内），下载包由 2.58 MB 降至约 59 KB。
+- 将 5 张预览截图等比缩至 1600×900，减小仓库体积与市场页加载耗时。
+
 ## [1.0.0] - 2026-12-31
 
 ### 新增
