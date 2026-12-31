@@ -111,6 +111,24 @@
 	},
 	"tokenColors": [
 		{
+			"name": "Markdown - Plain",
+			"scope": [
+				"text.html.markdown"
+			],
+			"settings": {
+				"foreground": "#E6F1FF"
+			}
+		},
+		{
+			"name": "Markdown - Raw Block Fenced",
+			"scope": [
+				"markup.fenced_code.block.markdown"
+			],
+			"settings": {
+				"foreground": "#E6F1FF"
+			}
+		},
+		{
 			"name": "Comment",
 			"scope": [
 				"comment",
@@ -533,16 +551,6 @@
 			}
 		},
 		{
-			"name": "Markdown - Plain",
-			"scope": [
-				"text.html.markdown",
-				"punctuation.definition.list_item.markdown"
-			],
-			"settings": {
-				"foreground": "#E6F1FF"
-			}
-		},
-		{
 			"name": "Markdown - Markup Raw Inline",
 			"scope": [
 				"markup.inline.raw.string.markdown",
@@ -674,29 +682,18 @@
 			}
 		},
 		{
-			"name": "Markdown - Raw Block Fenced",
+			"name": "Markdown - Fenced Delimiter",
 			"scope": [
-				"markup.raw.block.fenced.markdown"
-			],
-			"settings": {
-				"foreground": "#E6F1FF"
-			}
-		},
-		{
-			"name": "Markdown - Fenced Bode Block",
-			"scope": [
-				"punctuation.definition.fenced.markdown"
+				"punctuation.definition.markdown"
 			],
 			"settings": {
 				"foreground": "#5A7396"
 			}
 		},
 		{
-			"name": "Markdown - Fenced Bode Block Variable",
+			"name": "Markdown - List Item Marker",
 			"scope": [
-				"markup.raw.block.fenced.markdown",
-				"variable.language.fenced.markdown",
-				"punctuation.section.class.end"
+				"punctuation.definition.list_item.markdown"
 			],
 			"settings": {
 				"foreground": "#E6F1FF"
@@ -705,7 +702,8 @@
 		{
 			"name": "Markdown - Fenced Language",
 			"scope": [
-				"variable.language.fenced.markdown"
+				"fenced_code.block.language.markdown",
+				"fenced_code.block.language"
 			],
 			"settings": {
 				"foreground": "#FFB454"

@@ -250,7 +250,7 @@
 
 | `name` | `scope` | `settings` | 作用说明 |
 | --- | --- | --- | --- |
-| `Markdown - Plain` | `text.html.markdown`、`punctuation.definition.list_item.markdown` | `#E6F1FF` | Markdown 普通正文及列表项标记（`-`、`*`、数字序号）。 |
+| `Markdown - Plain` | `text.html.markdown` | `#E6F1FF` | Markdown 普通正文的默认底色。置于规则数组最前，使后续通用语言规则能为围栏代码块中的嵌入代码着色。 |
 | `Markdown - Markup Raw Inline` | `markup.inline.raw.string.markdown`、`markup.inline.raw.markdown` | `#C084FC` | 行内代码（反引号包裹的内容）。VS Code 内置 Markdown 语法实际发出 `markup.inline.raw.string.markdown`，故以此为准并保留通用写法兼容第三方语法。 |
 | `Markdown - Markup Raw Inline Punctuation` | `markup.inline.raw.string.markdown punctuation.definition.raw.markdown`、`markup.inline.raw.markdown punctuation.definition.raw.markdown` | `#5A7396` | 行内代码两侧的反引号本身。 |
 | `Markdown - Heading` | `markdown.heading`、`markup.heading \| markup.heading entity.name`、`markup.heading.markdown punctuation.definition.heading.markdown` | `#4ADE80` | Markdown 标题（`#` ~ `######`）及标题标记、标题文字。 |
@@ -263,11 +263,11 @@
 | `Markdown - Link` | `string.other.link.title.markdown` | `#38BDF8` | Markdown 链接的显示文字（`[text](url)` 中的 `text`）。 |
 | `Markdown - Link Description` | `string.other.link.description.title.markdown` | `#C084FC` | 链接标题/描述文字（`[text](url "title")` 中的 `title`）。 |
 | `Markdown - Link Anchor` | `constant.other.reference.link.markdown` | `#FDE047` | 链接目标地址或引用锚点（`url` / `[ref]`）。 |
-| `Markup - Raw Block` | `markup.raw.block` | `#C084FC` | 块级原始代码文本（缩进代码块与围栏代码块内容）。 |
-| `Markdown - Raw Block Fenced` | `markup.raw.block.fenced.markdown` | `#E6F1FF` | 围栏代码块（```` ``` ````）内容的底层色；`#00000050` 为带透明度的黑色（约 31% 不透明度）。 |
-| `Markdown - Fenced Bode Block` | `punctuation.definition.fenced.markdown` | `#5A7396` | 围栏代码块的反引号分隔线（`name` 中 "Bode" 为 "Block" 的拼写笔误）。 |
-| `Markdown - Fenced Bode Block Variable` | `markup.raw.block.fenced.markdown`、`variable.language.fenced.markdown`、`punctuation.section.class.end` | `#E6F1FF` | 覆盖上一条，将围栏代码块内容及语言标记恢复为亮色文本。 |
-| `Markdown - Fenced Language` | `variable.language.fenced.markdown` | `#FFB454` | 围栏代码块起始行的语言标识（如 ```` ```ts ```` 中的 `ts`）。 |
+| `Markup - Raw Block` | `markup.raw.block` | `#C084FC` | 缩进代码块（4 空格 / Tab）内容，紫罗兰色。 |
+| `Markdown - Raw Block Fenced` | `markup.fenced_code.block.markdown` | `#E6F1FF` | 围栏代码块（```` ``` ````）内容的默认底色，与正文同色；紧随 `Markdown - Plain` 置于规则数组靠前，让后续通用语言规则覆盖嵌入代码的语法高亮。 |
+| `Markdown - Fenced Delimiter` | `punctuation.definition.markdown` | `#5A7396` | 围栏代码块起始/结束行的 ```` ``` ```` 或 `~~~` 分隔线，灰蓝色。 |
+| `Markdown - List Item Marker` | `punctuation.definition.list_item.markdown` | `#E6F1FF` | 列表项标记（`-`、`*`、数字序号），保持正文色，避免被通用 `punctuation` 规则染成冰蓝。 |
+| `Markdown - Fenced Language` | `fenced_code.block.language.markdown`、`fenced_code.block.language` | `#FFB454` | 围栏代码块起始行的语言标识（如 ```` ```ts ```` 中的 `ts`），琥珀色。 |
 | `Markdown - Separator` | `meta.separator` | `#5A7396`、`bold` | 水平分隔线（`---`、`***`），加粗灰蓝色。 |
 | `Markup - Table` | `markup.table` | `#E6F1FF` | Markdown 表格文本。 |
 
@@ -339,9 +339,9 @@
 | --- | --- | --- |
 | 刻意避免覆盖 | `Keyword, Storage` 与 `Operator, Misc` | 已从 `Operator, Misc` 中移除 `keyword.control` 与 `constant.other.color`，使控制流关键字统一为红色、颜色字面量由 `Colors` 着金色。 |
 | 后定义者覆盖前者 | `Class, Support` → `Entity Types` | `support.type` 先被设为 `#FDE047`，后被设为 `#C084FC`。 |
-| 更具体的作用域优先 | `Markup - Raw Block` → `Markdown - Raw Block Fenced` → `Markdown - Fenced Bode Block Variable` | 围栏代码块先受通用块规则影响，再由更具体的规则覆盖为冷白文本。 |
+| 默认底色 + 后续覆盖 | `Markdown - Plain` → `Markdown - Raw Block Fenced` → 通用语言规则 → `Markdown - Fenced Delimiter` / `Markdown - Fenced Language` | 前两条置于数组最前，只为 Markdown 正文与围栏代码块设默认底色；嵌入代码由后续通用语言规则覆盖着色，分隔线与语言标识再由专属规则覆盖。 |
 | 仅设样式不改颜色 | `URL`、`Markup - Quote` | 未写 `foreground`，因此保留命中前已有的前景色，只追加 `underline` / `italic`。 |
-| 命名与实际 scope 不完全一致 | `CSS ID's`、`ES7 Bind Operator`、`Markdown - Fenced Bode Block` | 调整配色时应以 `scope` 为准，而不是仅看 `name`。 |
+| 命名与实际 scope 不完全一致 | `CSS ID's`、`ES7 Bind Operator` | 调整配色时应以 `scope` 为准，而不是仅看 `name`。 |
 
 ---
 
