@@ -2,7 +2,7 @@
   "name": "yz-theme",
   "displayName": "YZ Theme",
   "description": "Four coordinated VS Code color themes: deep-blue neon dark, eye-friendly dark, cool light and warm paper, with vivid syntax highlighting and WCAG-checked contrast.",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "publisher": "yzha5",
   "license": "MIT",
   "repository": {
